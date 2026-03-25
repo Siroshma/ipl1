@@ -1,0 +1,147 @@
+.dashboard-container {
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f4f5f7;
+}
+
+h2 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 24px;
+  color: #2e2e2e;
+}
+
+/* Table styles */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  table-layout: fixed;
+}
+
+.table th,
+.table td {
+  border: 1px solid #e0e0e0;
+  padding: 12px;
+  text-align: left;
+}
+
+.table th {
+  background-color: #e5e5e5;
+  color: #333;
+  font-weight: 600;
+}
+
+.table td {
+  background-color: #ffffff;
+}
+
+.table tr:hover td {
+  background-color: #f2f2f2;
+}
+
+/* Action buttons */
+td.action-items {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 10px;
+}
+
+/* Card sections */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+/* Email Form */
+.email-form-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+form div {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #444;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+input:hover,
+select:hover {
+  border-color: #999;
+}
+
+input:focus,
+select:focus {
+  border-color: #666;
+  outline: none;
+}
+
+/* Buttons */
+.edit,
+.delete,
+.search {
+  flex-grow: 1;
+  padding: 8px 16px;
+  font-size: 15px;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.edit,
+.search {
+  background-color: #6c757d;
+}
+
+.edit:hover,
+.search:hover {
+  background-color: #5a6268;
+  transform: translateY(-1px);
+}
+
+.delete {
+  background-color: #8b1e1e;
+}
+
+.delete:hover {
+  background-color: #6f1818;
+  transform: translateY(-1px);
+}
+
+/* Disabled Buttons */
+button[disabled] {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+/* Empty state */
+.empty-list {
+  padding: 10px;
+  text-align: center;
+  color: #666;
+}
